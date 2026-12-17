@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="Appearance">
+    <entry name="look" type="String"><default>night</default></entry>
+    <entry name="customBackground" type="Color"><default>#2a3042</default></entry>
+    <entry name="customText" type="Color"><default>#eef0f7</default></entry>
+    <entry name="customAccent" type="Color"><default>#9db8f5</default></entry>
+    <entry name="solidity" type="Int"><default>65</default><min>0</min><max>100</max></entry>
+    <entry name="radius" type="Int"><default>22</default><min>0</min><max>48</max></entry>
+    <entry name="border" type="Bool"><default>true</default></entry>
+    <entry name="showList" type="Bool"><default>true</default></entry>
+    <entry name="showSearch" type="Bool"><default>true</default></entry>
+    <entry name="showBars" type="Bool"><default>true</default></entry>
+    <entry name="showVolume" type="Bool"><default>true</default></entry>
+  </group>
+  <group name="Radio">
+    <entry name="country" type="String"><default></default></entry>
+    <entry name="favorites" type="String"><default>[]</default></entry>
+    <entry name="custom" type="String"><default>[]</default></entry>
+    <entry name="last" type="String"><default></default></entry>
+    <entry name="volume" type="Double"><default>0.8</default></entry>
+  </group>
+</kcfg>

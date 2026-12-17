@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github._00shahaf.RadioPlanet</id>
+  <name>Radio Planet</name>
+  <summary>Live radio from around the world</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github._00shahaf"><name>Dumpster Fire Studio</name></developer>
+  <description>
+    <p>Listen to tens of thousands of live radio stations from 199 countries, and to podcasts.</p>
+    <ul>
+      <li>Browse by country, region or genre, or search worldwide</li>
+      <li>Add your own stations from a link, a playlist file or a station's web page</li>
+      <li>Favorites, a shut-off timer, media keys and color themes, including your country's flag</li>
+      <li>No ads and no account</li>
+    </ul>
+    <p>Stations come from radio-browser.info, podcasts from Apple Podcasts.</p>
+  </description>
+  <launchable type="desktop-id">io.github._00shahaf.RadioPlanet.desktop</launchable>
+  <url type="homepage">https://github.com/00shahaf/RadioPlanet</url>
+  <url type="bugtracker">https://github.com/00shahaf/RadioPlanet/issues</url>
+  <url type="vcs-browser">https://github.com/00shahaf/RadioPlanet</url>
+  <url type="donation">https://www.paypal.com/ncp/payment/UP2TTYZWYGVGJ</url>
+  <screenshots>
+    <screenshot type="default"><image>https://raw.githubusercontent.com/00shahaf/RadioPlanet/main/screenshots/app-playing.png</image><caption>A station playing</caption></screenshot>
+    <screenshot><image>https://raw.githubusercontent.com/00shahaf/RadioPlanet/main/screenshots/app-light.png</image><caption>One of the light color themes</caption></screenshot>
+    <screenshot><image>https://raw.githubusercontent.com/00shahaf/RadioPlanet/main/screenshots/app-podcasts.png</image><caption>Podcasts</caption></screenshot>
+    <screenshot><image>https://raw.githubusercontent.com/00shahaf/RadioPlanet/main/screenshots/app-countries.png</image><caption>Choosing a country</caption></screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.1.0" date="2026-12-17"><description><p>First version.</p></description></release></releases>
+</component>

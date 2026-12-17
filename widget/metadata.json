@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "io.github._00shahaf.RadioPlanet.widget",
+        "Name": "Radio Planet",
+        "Description": "Live radio from 199 countries, on your desktop or panel",
+        "Icon": "radio",
+        "Category": "Multimedia",
+        "License": "GPL-3.0-only",
+        "Version": "0.1.0",
+        "Authors": [
+            {
+                "Name": "Dumpster Fire Studio"
+            }
+        ],
+        "Website": "https://github.com/00shahaf/RadioPlanet"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

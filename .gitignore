@@ -1,0 +1,10 @@
+# made by build.sh
+/dist/
+/app/radioworld/stations.db
+/widget/contents/code/stations/
+__pycache__/
+
+# the owner's own notes
+/NOTES.md
+*.docx
+/Preview of the GitHub page.html

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Radio Planet
+GenericName=Internet Radio
+Comment=Live radio stations from 199 countries, and podcasts
+Exec=radio-world
+Icon=io.github._00shahaf.RadioPlanet
+Categories=AudioVideo;Audio;Player;
+Keywords=radio;station;stream;music;news;podcast;FM;
+StartupNotify=true
