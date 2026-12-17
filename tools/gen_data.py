@@ -198,4 +198,4 @@ for s in il["stations"]:
     if s["logo"]:
         name = s["logo"].removeprefix("app:")
         subprocess.run(["magick", out / "pictures" / name, "-resize", "128x128>", "-strip", f"PNG8:{box / 'pictures' / name}"], check=True)
-shutil.copy(next((here / "app/data/icons").rglob("*RadioPlanet.svg")), box / "pictures/radio-world.svg")
+shutil.copy(here / "tools/icon-small.svg", box / "pictures/radio-world.svg")  # without the name, which can't be read in a panel

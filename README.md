@@ -1,5 +1,7 @@
 # Radio Planet
 
+<img src="app/data/icons/hicolor/scalable/apps/io.github._00shahaf.RadioPlanet.svg" width="128" alt="">
+
 Live radio from around the world, for the Linux desktop. No ads, no account.
 
 ![Radio Planet playing a station](screenshots/app-playing.png)
